@@ -4,15 +4,15 @@ A property rental management system. Landlords manage buildings, units, tenants 
 
 ## Features
 
-- **Buildings and units** with full CRUD.
-- **Tenants and contracts**: create, edit and terminate lease contracts.
-- **Rent schedules**: automatic schedule per contract, update status per installment.
-- **Payments**: record a payment against a schedule, view the receipt, download a PDF receipt.
-- **Additional charges** on top of rent.
-- **Maintenance requests** per unit.
-- **Notifications** with mark-as-read and mark-all-read.
-- **Reports** with Excel export for payments and contracts.
-- **Roles and permissions** (Spatie Permission) and an **activity / audit log** (Spatie Activitylog).
+- Buildings and units with full CRUD.
+- Tenants and contracts: create, edit and terminate lease contracts.
+- Rent schedules: automatic schedule per contract, update status per installment.
+- Payments: record a payment against a schedule, view the receipt, download a PDF receipt.
+- Additional charges on top of rent.
+- Maintenance requests per unit.
+- Notifications with mark-as-read and mark-all-read.
+- Reports with Excel export for payments and contracts.
+- Roles and permissions (Spatie Permission) and an activity / audit log (Spatie Activitylog).
 - Authentication with Laravel Breeze (login, register, email verification, password reset).
 
 ## Tech stack
@@ -44,7 +44,3 @@ php artisan serve
 ```bash
 php artisan test
 ```
-
-## Author
-
-Ahmed Elnmr, https://github.com/Ahmedelnmr
